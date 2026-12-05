@@ -44,7 +44,7 @@ const sectionObserver = new IntersectionObserver(
   },
   { rootMargin: "-45% 0px -50% 0px" }
 );
-["about", "game", "software", "contact"].forEach((id) => sectionObserver.observe(document.getElementById(id)));
+["about", "game", "software", "hobby", "contact"].forEach((id) => sectionObserver.observe(document.getElementById(id)));
 
 // Scroll reveal
 const revealObserver = new IntersectionObserver(
@@ -60,10 +60,10 @@ const revealObserver = new IntersectionObserver(
 );
 document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
 
-// Lightbox for project screenshots
+// Lightbox untuk tangkapan skrin projek dan lukisan hobi
 const lightbox = document.getElementById("lightbox");
 const lbImg = lightbox.querySelector("img");
-document.querySelectorAll(".project__gallery img").forEach((img) =>
+document.querySelectorAll(".project__gallery img, .hobby__gallery img").forEach((img) =>
   img.addEventListener("click", () => {
     lbImg.src = img.src;
     lbImg.alt = img.alt;
