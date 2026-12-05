@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Hasif Fikri — Game & Software Developer</title>
+  <meta name="description" content="Portfolio of Muhammad Hasif Fikri bin Mohd Sapri — Computer Science student, Game Developer (Unity, C#) and Software Developer (Web, Mobile, C#)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">Hasif<span>.</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#game">Game Dev</a>
+      <a href="#software">Software Dev</a>
+      <a href="#contact" class="nav__cta">Let's connect</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="container hero__inner">
+      <p class="eyebrow reveal">Portfolio · 2026</p>
+      <h1 class="hero__title reveal">
+        <em>Muhammad</em><br />Hasif Fikri
+      </h1>
+      <span class="rule rule--center reveal"></span>
+      <p class="hero__sub reveal">Game, Software, Multimedia &amp; Graphic Developer</p>
+
+      <div class="paths reveal">
+        <a href="#game" class="path path--game">
+          <span class="path__num">01</span>
+          <span class="path__label">Game Developer</span>
+          <span class="path__desc">Unity · C# · 2D / 3D / VR</span>
+          <span class="path__arrow">→</span>
+        </a>
+        <a href="#software" class="path path--soft">
+          <span class="path__num">02</span>
+          <span class="path__label">Software Developer</span>
+          <span class="path__desc">Web · Mobile UI · C# / OOP</span>
+          <span class="path__arrow">→</span>
+        </a>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__text">
+        <p class="eyebrow reveal">Who I Am</p>
+        <h2 class="section__title reveal">A Computer Science student who builds things people <em>play</em> and <em>use</em>.</h2>
+        <span class="rule reveal"></span>
+        <p class="lead reveal">
+          I'm passionate about crafting engaging 2D, 3D and VR gameplay experiences as well as functional,
+          responsive software solutions. My approach combines structured problem-solving, clean coding
+          practices and creative multimedia principles.
+        </p>
+        <div class="stats reveal">
+          <div><strong>5</strong><span>Projects built</span></div>
+          <div><strong>3</strong><span>Released titles</span></div>
+          <div><strong>100%</strong><span>Solo developed</span></div>
+        </div>
+      </div>
+      <div class="about__photo reveal">
+        <div class="photo-frame">
+          <img src="images/profile.jpg" alt="Portrait of Muhammad Hasif Fikri" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAME DEVELOPER ============ -->
+  <section class="track track--game" id="game">
+    <div class="container">
+      <div class="track__head">
+        <span class="track__num reveal">01</span>
+        <div>
+          <p class="eyebrow eyebrow--light reveal">Track One</p>
+          <h2 class="track__title reveal">Game <em>Developer</em></h2>
+        </div>
+      </div>
+
+      <div class="split">
+        <p class="lead lead--light reveal">
+          I'm an aspiring Game Developer specialising in <strong>Unity game development, C# scripting and interactive
+          level design</strong>. My academic projects have sharpened my ability to design player progression, build core
+          mechanics, and create immersive player experiences.
+        </p>
+        <ul class="tiles reveal">
+          <li>Unity Game Development</li>
+          <li>C# Gameplay Scripting</li>
+          <li>Level Design &amp; Layout</li>
+          <li>UI Systems &amp; Menus</li>
+          <li>Enemy AI &amp; Mechanics</li>
+          <li>Game Testing &amp; Debugging</li>
+        </ul>
+      </div>
+
+      <div class="skills reveal">
+        <div class="skill">
+          <h3>Game Design</h3>
+          <p>Level design, player progression, puzzle mechanics, game rules.</p>
+        </div>
+        <div class="skill">
+          <h3>UI &amp; Multimedia</h3>
+          <p>UI systems, main menus, Figma wireframes, visual assets.</p>
+        </div>
+        <div class="skill">
+          <h3>Programming</h3>
+          <p>C# scripting, player movement, enemy AI, save systems.</p>
+        </div>
+        <div class="skill">
+          <h3>Tools</h3>
+          <p>Unity, Visual Studio Code, Autodesk Maya, Figma, Canva.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead reveal">Selected Game Projects</h3>
+
+      <!-- Project: Sneak Snuck Pop Pup -->
+      <article class="project reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/sneak-1.png" alt="Sneak Snuck Pop Pup level overview" />
+          <div class="project__thumbs">
+            <img src="images/sneak-2.png" alt="Spider guards patrolling" />
+            <img src="images/sneak-3.png" alt="Player picking up items" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">3D Stealth-Action</span>
+          <h4>Sneak Snuck Pop Pup</h4>
+          <p>
+            A 3D stealth-action game featuring camera-relative third-person movement, NavMesh AI patrol guards with
+            line-of-sight raycasting, and an interactive inventory system. Implemented robust physics collision
+            handling, animator state machine transitions for aiming and shooting, and vector arithmetic for smooth
+            camera tracking and player rotation.
+          </p>
+          <ul class="meta">
+            <li><span>Role</span>Solo Developer</li>
+            <li><span>Tools</span>Unity 2022.3.62f3, C#</li>
+            <li><span>Status</span>Released on itch.io</li>
+          </ul>
+          <a class="btn" href="https://shibo-momotaro.itch.io/sneak-snuck-pop-pup" target="_blank" rel="noopener">Play on itch.io <span>↗</span></a>
+        </div>
+      </article>
+
+      <!-- Project: Echoes of Light -->
+      <article class="project project--flip reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/echoes-1.png" alt="Echoes of Light gameplay" />
+          <div class="project__thumbs">
+            <img src="images/echoes-2.png" alt="Echoes of Light platforming" />
+            <img src="images/echoes-3.png" alt="Echoes of Light boss fight" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">2D Side-Scrolling Adventure</span>
+          <h4>Echoes of Light</h4>
+          <p>
+            A 2D side-scroller with responsive custom player controllers, animator state transitions (Idle, Run, Jump,
+            Attack) and persistent item unlocks. Features melee sword combat, ranged projectiles, colour-coded health
+            bars, checkpoint respawns, NPC dialogue managers, enemy AI patrols with line-of-sight tracking, and
+            environmental hazards like falling physics spikes.
+          </p>
+          <ul class="meta">
+            <li><span>Role</span>Solo Developer</li>
+            <li><span>Tools</span>Unity 2022.3.61f1, C#</li>
+            <li><span>Status</span>Released on itch.io</li>
+          </ul>
+          <a class="btn" href="https://shibo-momotaro.itch.io/echoes-of-light" target="_blank" rel="noopener">Play on itch.io <span>↗</span></a>
+        </div>
+      </article>
+
+      <!-- Project: Healthy Cooking Simulator -->
+      <article class="project reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/cooking-1.png" alt="Healthy Cooking Simulator kitchen" />
+          <div class="project__thumbs project__thumbs--one">
+            <img src="images/cooking-2.png" alt="VR ingredient selection UI" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">Virtual Reality Simulation</span>
+          <h4>Healthy Cooking Simulator</h4>
+          <p>
+            An immersive VR cooking simulation built with the XR Interaction Toolkit, training users in kitchen hygiene,
+            ingredient selection and food preparation. Includes direct and ray-based grab interactors, teleportation
+            locomotion with anchor rugs, instructional UI workflows, and haptic-auditory feedback.
+          </p>
+          <ul class="meta">
+            <li><span>Role</span>Solo Developer</li>
+            <li><span>Tools</span>Unity 2022.3.61f1, C#, XR Toolkit</li>
+            <li><span>Status</span>Released on Unity Play</li>
+          </ul>
+          <a class="btn" href="https://play.unity.com/api/v1/games/game/6ca54eb2-cd72-4a06-898a-5351b43f531e/build/latest/frame" target="_blank" rel="noopener">Play on Unity Play <span>↗</span></a>
+        </div>
+      </article>
+
+      <!-- Project: Syntax Saga -->
+      <article class="project project--flip reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/syntax-1.png" alt="Syntax Saga title screen" />
+          <div class="project__thumbs">
+            <img src="images/syntax-2.png" alt="Syntax Saga level select" />
+            <img src="images/syntax-3.png" alt="Syntax Saga code-block gameplay" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge badge--live">● In Development</span>
+          <h4>Syntax Saga</h4>
+          <p class="project__tagline">A 2D Game-Based Learning Platform for Basic Coding Skills</p>
+          <p>
+            An educational pixel-art game that teaches sequential C programming execution through interactive
+            code-block assembly mechanics. Includes custom pause UIs, audio mixing controls, animator state machines
+            for the penguin mascot Gunther, and scripted dialogue with the mentor NPC, Carl.
+          </p>
+          <ul class="meta">
+            <li><span>Role</span>Solo Developer</li>
+            <li><span>Tools</span>Unity 2022.3.61f1, C#</li>
+            <li><span>Status</span>Ongoing</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SOFTWARE DEVELOPER ============ -->
+  <section class="track track--soft" id="software">
+    <div class="container">
+      <div class="track__head">
+        <span class="track__num reveal">02</span>
+        <div>
+          <p class="eyebrow reveal">Track Two</p>
+          <h2 class="track__title reveal">Software <em>Developer</em></h2>
+        </div>
+      </div>
+
+      <div class="split">
+        <p class="lead reveal">
+          I'm an aspiring Software Developer specialising in <strong>web development, mobile app interfaces and C#
+          programming</strong>. I focus on building functional, responsive software through structured programming and
+          clean code, using C#, PHP, MySQL, JavaScript, HTML/CSS and XML.
+        </p>
+        <ul class="tiles reveal">
+          <li>C# &amp; Object-Oriented Programming</li>
+          <li>Software &amp; App Development</li>
+          <li>Full-Stack Web (PHP &amp; MySQL)</li>
+          <li>UI Systems &amp; Menus</li>
+          <li>Problem Solving &amp; Logic</li>
+          <li>Testing &amp; Debugging</li>
+        </ul>
+      </div>
+
+      <div class="skills reveal">
+        <div class="skill">
+          <h3>Software Development</h3>
+          <p>System logic, web applications, mobile interfaces, clean code practices.</p>
+        </div>
+        <div class="skill">
+          <h3>Web &amp; Mobile UI</h3>
+          <p>Responsive web layouts, Android Studio XML, Figma wireframes, UI components.</p>
+        </div>
+        <div class="skill">
+          <h3>Programming</h3>
+          <p>C#, PHP, MySQL, JavaScript, HTML/CSS, problem solving, debugging.</p>
+        </div>
+        <div class="skill">
+          <h3>Tools &amp; Tech</h3>
+          <p>Visual Studio Code, XAMPP, phpMyAdmin, Android Studio, Unity, Figma.</p>
+        </div>
+      </div>
+
+      <h3 class="subhead reveal">Selected Software Projects</h3>
+
+      <!-- Project: Website Development -->
+      <article class="project reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/web-1.png" alt="Web application login page" />
+          <div class="project__thumbs project__thumbs--top">
+            <img src="images/web-2.png" alt="Event registration table" />
+            <img src="images/web-3.png" alt="Event operations admin form" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">Full-Stack Web Application</span>
+          <h4>FK Student Club Management System</h4>
+          <p class="project__tagline">Club, event &amp; QR attendance platform for the Faculty of Computing</p>
+          <p>
+            A full-stack PHP &amp; MySQL web system that manages faculty clubs, committees, events and student
+            engagement, with separate dashboards for Administrators, Committee members and Students.
+          </p>
+          <ul class="features">
+            <li><strong>QR attendance check-in</strong>: committees generate time-boxed QR slots; students scan with their phone camera and are marked Present, Late or Absent automatically.</li>
+            <li><strong>Merit points &amp; rankings</strong>: points awarded per check-in feed a faculty engagement leaderboard and student activity tiers.</li>
+            <li><strong>Analytics dashboards</strong>: Chart.js bar, line and doughnut charts for events per club, popular events and attendance trends.</li>
+            <li><strong>Secure role-based access</strong>: hashed passwords, session-based login and prepared SQL statements.</li>
+            <li><strong>Full management</strong>: create, edit and delete clubs, committees, events, users and membership requests, plus student profile photo uploads.</li>
+          </ul>
+          <ul class="meta">
+            <li><span>Role</span>Web Developer</li>
+            <li><span>Stack</span>PHP, MySQL, JavaScript, HTML, CSS</li>
+            <li><span>Libraries</span>Chart.js, PHP QR Code, html5-qrcode</li>
+            <li><span>Tools</span>VS Code, XAMPP, phpMyAdmin</li>
+            <li><span>Status</span>Completed · Runs locally with XAMPP</li>
+          </ul>
+          <a class="btn" href="downloads/FKstudentclub-demo.zip" download>Download demo (ZIP, 6.9 MB) <span>↓</span></a>
+          <div class="howto">
+            <p class="howto__title">How to run it</p>
+            <ol>
+              <li>Install <a href="https://www.apachefriends.org" target="_blank" rel="noopener">XAMPP</a> and start <strong>Apache</strong> and <strong>MySQL</strong>.</li>
+              <li>Copy the <code>FKstudentclub</code> folder from the zip into <code>C:\xampp\htdocs\</code>.</li>
+              <li>In <code>localhost/phpmyadmin</code>, create a database named <code>fkclub</code> and import <code>database/fkclub.sql</code>.</li>
+              <li>Open <code>localhost/FKstudentclub/login.php</code>.</li>
+            </ol>
+            <p class="howto__logins">
+              Demo logins (password <code>demo123</code>, select the matching role):<br />
+              Administrator <code>A001</code> · Committee <code>C001</code> · Student <code>S001</code>
+            </p>
+            <p class="howto__note">Full instructions are in README.txt inside the zip. All data is sample data.</p>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="subhead subhead--small reveal">Also built with C# &amp; Unity</h3>
+      <div class="mini-grid reveal">
+        <a class="mini" href="#game">
+          <img src="images/cooking-1.png" alt="" />
+          <div><h5>Healthy Cooking Simulator</h5><p>VR training application · XR Interaction Toolkit</p></div>
+        </a>
+        <a class="mini" href="#game">
+          <img src="images/syntax-1.png" alt="" />
+          <div><h5>Syntax Saga</h5><p>Educational coding platform · C# / UI systems</p></div>
+        </a>
+        <a class="mini" href="#game">
+          <img src="images/sneak-1.png" alt="" />
+          <div><h5>Sneak Snuck Pop Pup</h5><p>AI, inventory &amp; physics systems in C#</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <p class="eyebrow eyebrow--light reveal">Get in touch</p>
+      <h2 class="contact__title reveal">Let's <em>connect.</em></h2>
+      <p class="contact__sub reveal">Open to internships, collaborations and opportunities in game and software development.</p>
+      <div class="contact__cards reveal">
+        <a href="mailto:hasiffikri2004@gmail.com" class="ccard">
+          <span>Email</span>hasiffikri2004@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/hasif-fikri-6ab832389/" target="_blank" rel="noopener" class="ccard">
+          <span>LinkedIn</span>hasif-fikri-6ab832389
+        </a>
+      </div>
+    </div>
+    <footer class="footer container">
+      <p>© <span id="year"></span> Muhammad Hasif Fikri bin Mohd Sapri</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <img alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
