@@ -225,6 +225,13 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .project__thumbs--top img { object-position: top center; background: #fff; }
 .project__thumbs--one { grid-template-columns: 1fr; }
 .project__thumbs--one img { aspect-ratio: 21 / 9; object-position: center 30%; }
+/* Gambar rajah/teks: tunjuk penuh tanpa dipotong */
+.project__main--contain, .project__thumbs--contain img, .project__img--contain { object-fit: contain; background: #fff; }
+.project__main--top { object-position: top center; }
+
+/* ---------------- REKA BENTUK UX ---------------- */
+.ux { background: var(--cream-2); }
+.ux .project { padding-bottom: 20px; }
 
 .badge {
   display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
@@ -297,12 +304,12 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .mini p { font-size: 0.88rem; color: var(--muted); }
 
 /* ---------------- HOBI ---------------- */
-.hobby { background: var(--cream-2); }
+.hobby { background: var(--cream); }
 .hobby__grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; align-items: center; }
 .hobby__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
 .hobby__tags li {
   font-size: 0.82rem; font-weight: 500; padding: 7px 14px; border-radius: 999px;
-  border: 1px solid var(--line); color: var(--ink-soft); background: var(--cream);
+  border: 1px solid var(--line); color: var(--ink-soft); background: var(--cream-2);
 }
 /* Grid lukisan: satu besar di kiri, empat kecil di kanan */
 .hobby__gallery {

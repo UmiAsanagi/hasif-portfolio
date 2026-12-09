@@ -19,6 +19,7 @@
       <a href="#about">About</a>
       <a href="#game">Game Dev</a>
       <a href="#software">Software Dev</a>
+      <a href="#ux">UX Design</a>
       <a href="#hobby">Hobby</a>
       <a href="#contact" class="nav__cta">Let's connect</a>
     </nav>
@@ -331,6 +332,71 @@
         </div>
       </article>
 
+      <!-- Projek: Peningkatan imej X-ray (DIP) -->
+      <article class="project project--flip reveal">
+        <div class="project__gallery">
+          <img class="project__main project__main--contain" src="images/xray-1.jpg" alt="Chest X-ray shown as original, enhanced, edge-segmented and pseudo-coloured" loading="lazy" />
+          <div class="project__thumbs project__thumbs--contain">
+            <img src="images/xray-2.jpg" alt="Five-step processing workflow diagram" loading="lazy" />
+            <img src="images/xray-3.jpg" alt="Quality metrics, GLCM features and diagnosis output" loading="lazy" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">Image Processing · Healthcare</span>
+          <h4>Medical X-ray Image Enhancement</h4>
+          <p class="project__tagline">A Python desktop tool that sharpens X-rays and flags possible fractures</p>
+          <p>
+            A GUI application that loads an X-ray and runs it through a five-stage digital image processing pipeline,
+            making bone structure easier to read and highlighting regions that may need a closer look.
+          </p>
+          <ul class="features">
+            <li><strong>Enhancement</strong>: CLAHE fixes uneven contrast, then unsharp masking sharpens bone edges.</li>
+            <li><strong>Density view</strong>: JET pseudo-colouring maps hard bone to red and low-density areas to blue, so breaks stand out.</li>
+            <li><strong>Segmentation</strong>: Canny edge detection outlines bone shapes and cracks.</li>
+            <li><strong>Classification</strong>: GLCM texture features (contrast, energy, homogeneity) feed a rule-based Normal / Abnormal result.</li>
+            <li><strong>Quality check</strong>: reports MSE and PSNR to measure how much the image changed.</li>
+          </ul>
+          <ul class="meta">
+            <li><span>Team</span>Group project · 4 members</li>
+            <li><span>Stack</span>Python, OpenCV, scikit-image, NumPy</li>
+            <li><span>UI</span>Tkinter, Matplotlib</li>
+            <li><span>Course</span>Digital Image Processing</li>
+            <li><span>Status</span>Completed</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Projek: Sistem pengurusan pelanggan Laravel -->
+      <article class="project reveal">
+        <div class="project__gallery">
+          <img class="project__main project__main--top" src="images/laravel-1.jpg" alt="Customer records table rendered with Blade and Bootstrap" loading="lazy" />
+          <div class="project__thumbs project__thumbs--one">
+            <img src="images/laravel-2.jpg" alt="Running Laravel database migrations in the terminal" loading="lazy" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">MVC Web Application</span>
+          <h4>Customer Management System</h4>
+          <p class="project__tagline">Laravel app for storing, listing and filtering client records</p>
+          <p>
+            A server-side web application built on Laravel's Model-View-Controller pattern, with the database schema,
+            sample data and filtering all handled through the framework.
+          </p>
+          <ul class="features">
+            <li><strong>MVC structure</strong>: Eloquent model, controller for requests and filters, Blade view for the table.</li>
+            <li><strong>Migrations</strong>: the MySQL schema is versioned in code, including a unique email constraint.</li>
+            <li><strong>Seeded data</strong>: model factories and Faker generate realistic test customers.</li>
+            <li><strong>Dynamic filtering</strong>: the controller builds conditional Eloquent queries to filter customers by gender and birth year.</li>
+          </ul>
+          <ul class="meta">
+            <li><span>Role</span>Solo Developer</li>
+            <li><span>Stack</span>PHP, Laravel, MySQL, Blade, Bootstrap</li>
+            <li><span>Tools</span>Composer, XAMPP, phpMyAdmin, VS Code</li>
+            <li><span>Status</span>Completed</li>
+          </ul>
+        </div>
+      </article>
+
       <h3 class="subhead subhead--small reveal">Also built with C# &amp; Unity</h3>
       <div class="mini-grid reveal">
         <a class="mini" href="#game">
@@ -346,6 +412,51 @@
           <div><h5>Sneak Snuck Pop Pup</h5><p>AI, inventory &amp; physics systems in C#</p></div>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ REKA BENTUK UX ============ -->
+  <section class="section ux" id="ux">
+    <div class="container">
+      <p class="eyebrow reveal">UI/UX Design</p>
+      <h2 class="section__title reveal">Designing <em>with</em> users</h2>
+      <span class="rule reveal"></span>
+      <p class="lead reveal">
+        Before building an interface, I start with the people who will use it: interviews, surveys and personas
+        first, then wireframes, then a high-fidelity prototype tested against what users actually said.
+      </p>
+
+      <article class="project reveal">
+        <div class="project__gallery">
+          <img class="project__main" src="images/rebulat-1.jpg" alt="ReBulat high-fidelity app screens: home, points and redeem" loading="lazy" />
+          <div class="project__thumbs">
+            <img src="images/rebulat-2.jpg" alt="User personas Aiman and Vivian" loading="lazy" />
+            <img class="project__img--contain" src="images/rebulat-3.jpg" alt="Low-fidelity wireframes for login and sign up" loading="lazy" />
+          </div>
+        </div>
+        <div class="project__body">
+          <span class="badge">UX Case Study · Mobile App</span>
+          <h4>ReBulat</h4>
+          <p class="project__tagline">A rewards app that turns recycling into a habit</p>
+          <p>
+            A mobile app paired with a smart recycling bin: each deposit generates a QR code, users scan it to earn
+            points, and points are redeemed for vouchers at partner stores.
+          </p>
+          <ul class="features">
+            <li><strong>User research</strong>: 4 in-depth interviews and a survey of 35 respondents on recycling habits and motivations.</li>
+            <li><strong>Analysis</strong>: user personas, scenarios and a task flow built from the research findings.</li>
+            <li><strong>Design iterations</strong>: low-fidelity wireframes refined into a high-fidelity prototype.</li>
+            <li><strong>Key features</strong>: QR point collection, weekly point limit, reward redemption, history and reminders.</li>
+            <li><strong>Fraud prevention</strong>: QR codes regenerate on every deposit so points can't be claimed twice.</li>
+          </ul>
+          <ul class="meta">
+            <li><span>Team</span>Group project · 4 members</li>
+            <li><span>Methods</span>Interviews, surveys, personas, scenarios, prototyping</li>
+            <li><span>Course</span>Human-Computer Interaction</li>
+            <li><span>Status</span>Completed</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 

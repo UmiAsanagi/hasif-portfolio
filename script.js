@@ -44,7 +44,7 @@ const sectionObserver = new IntersectionObserver(
   },
   { rootMargin: "-45% 0px -50% 0px" }
 );
-["about", "game", "software", "hobby", "contact"].forEach((id) => sectionObserver.observe(document.getElementById(id)));
+["about", "game", "software", "ux", "hobby", "contact"].forEach((id) => sectionObserver.observe(document.getElementById(id)));
 
 // Scroll reveal
 const revealObserver = new IntersectionObserver(
