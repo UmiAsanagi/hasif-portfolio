@@ -30,6 +30,23 @@ links.querySelectorAll("a").forEach((a) =>
   })
 );
 
+// Menu resume: buka/tutup bila klik, tutup bila klik di luar
+const resumeBox = document.querySelector(".nav__resume");
+if (resumeBox) {
+  const btn = resumeBox.querySelector(".nav__resume-btn");
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const open = resumeBox.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+  });
+  document.addEventListener("click", (e) => {
+    if (!resumeBox.contains(e.target)) {
+      resumeBox.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
 // Active nav link
 const navMap = {};
 links.querySelectorAll("a[href^='#']").forEach((a) => (navMap[a.getAttribute("href").slice(1)] = a));

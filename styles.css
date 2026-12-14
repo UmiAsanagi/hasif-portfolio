@@ -247,6 +247,38 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .track--soft { background: var(--cream); }
 
 .track__head { display: flex; align-items: flex-end; gap: 32px; margin-bottom: 64px; }
+
+/* ---------------- RESUME ---------------- */
+/* Butang resume di sebelah tajuk setiap trek */
+.resume-btn {
+  margin-left: auto; align-self: center; display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 0.95rem; white-space: nowrap;
+  background: var(--accent-fill); color: #fff; box-shadow: 0 14px 30px -16px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), background 0.3s;
+}
+.resume-btn svg, .nav__menu svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.resume-btn__ext { transition: transform 0.3s var(--ease); }
+.resume-btn:hover { transform: translateY(-3px); box-shadow: 0 20px 36px -16px rgba(0, 0, 0, 0.55); }
+.resume-btn:hover .resume-btn__ext { transform: translate(3px, -3px); }
+.track--game .resume-btn { background: #8cc0c7; color: var(--night); }
+
+/* Menu "Resume" di bar navigasi */
+.nav__resume { position: relative; }
+.nav__resume-btn { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0; }
+.nav__resume-btn span { font-size: 0.7em; margin-left: 2px; display: inline-block; transition: transform 0.3s; }
+.nav__resume.open .nav__resume-btn span { transform: rotate(180deg); }
+.nav__menu {
+  position: absolute; top: calc(100% + 14px); right: -12px; min-width: 250px; padding: 8px;
+  background: #fff; color: var(--ink); border-radius: 14px; border: 1px solid var(--line);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.35);
+  opacity: 0; visibility: hidden; transform: translateY(-6px); transition: 0.25s var(--ease);
+}
+.nav__resume.open .nav__menu, .nav__resume:focus-within .nav__menu { opacity: 1; visibility: visible; transform: none; }
+.nav__menu a { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 10px; color: var(--accent-fill); }
+.nav__menu a::after { display: none; }
+.nav__menu a:hover { background: var(--cream-2); }
+.nav__menu span { display: flex; flex-direction: column; font-size: 0.78rem; color: var(--ink-soft); font-weight: 400; }
+.nav__menu strong { font-size: 0.95rem; color: var(--ink); font-weight: 600; }
 .track__num {
   font-family: var(--serif); font-style: italic; font-size: clamp(5rem, 12vw, 10rem);
   line-height: 0.8; color: var(--accent);
@@ -482,4 +514,16 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
   .track--game .skill + .skill { border-color: var(--line-light); }
   .stats { gap: 28px; }
   .footer { flex-direction: column; gap: 10px; }
+}
+
+/* Resume pada skrin kecil */
+@media (max-width: 760px) {
+  .track__head { flex-wrap: wrap; }
+  .resume-btn { margin-left: 0; width: 100%; justify-content: center; }
+  .nav__resume-btn { display: none; }
+  .nav__menu {
+    position: static; opacity: 1; visibility: visible; transform: none; min-width: 0;
+    background: none; border: 0; box-shadow: none; padding: 0; display: flex; flex-direction: column; gap: 6px; align-items: center;
+  }
+  .nav__menu a { padding: 6px 12px; }
 }
