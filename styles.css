@@ -354,6 +354,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .btn:hover span { transform: translate(3px, -3px); }
 .btn[download]:hover span { transform: translateY(3px); }
 
+/* Baris butang: dua butang sebelah-menyebelah */
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn--ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+.btn--ghost:hover { background: var(--accent-fill); color: #fff; }
+
 /* How-to-run box */
 .howto {
   margin-top: 22px; padding: 20px 22px; border-radius: 10px;
